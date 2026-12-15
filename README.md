@@ -1,20 +1,6 @@
-﻿# KSK Farms
+# ashwanth-kannan.github.io
 
-Website for KSK Farms — original country chicken and farm fresh eggs,
-Saravanampatti, Coimbatore.
+Personal site of Ashwanth Kannan, Robotics and AI engineer. The portfolio is a single static page (`index.html`) served with GitHub Pages, and the 3D scene in the opening section is built with three.js.
 
-
-## What it does
-- Bilingual (English / Tamil) with a language toggle
-- WhatsApp order builder — customers pick quantities and the message is
-  written for them, then sent to the phone number
-- Orders are also emailed as a record (Web3Forms)
-- Tap-to-call and WhatsApp buttons throughout, sticky on mobile
-- Google Maps embed and directions
-
-## Editing
-Everything lives in `index.html` — markup, styles and script in one file.
-Images are in `assets/`.
-
-To change the order-record email, set `ORDER_FORM_KEY` near the bottom
-of `index.html` to a key from https://web3forms.com
+- Portfolio: https://ashwanth-kannan.github.io/
+- KSK Farms website: https://ashwanth-kannan.github.io/ksk-farms/ (files in `ksk-farms/`)
